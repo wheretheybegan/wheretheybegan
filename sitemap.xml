@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://wheretheybegan.com/</loc>
+    <!-- Featured film title is the single line in featured-title.txt. -->
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RoS4hstMQfM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>__FEATURED_TITLE_XML__</video:title>
+      <video:description>In April 2000, Tom Brady was so embarrassed by the NFL Draft that he left his parents' house while six other quarterbacks heard their names. He went 199th.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RoS4hstMQfM</video:player_loc>
+      <video:duration>550</video:duration>
+      <video:publication_date>2026-11-26T10:00:00-05:00</video:publication_date>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/TrY8zHcJ-D8/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Michael Jordan Was Told He Wasn't Good Enough. He Never Forgot.</video:title>

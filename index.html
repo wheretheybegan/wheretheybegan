@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      Featured film title: the single line in featured-title.txt. The build writes
+      that exact string into the hero, film list, image alts, JSON-LD name, and sitemap.
+    -->
     <title>Where They Began | Origin Stories on YouTube</title>
     <meta
       name="description"
@@ -19,24 +23,47 @@
       content="Where They Began tells origin stories of creators, innovators, and athletes. One life. One Sunday. No host. A movie. New episode every week"
     />
     <meta property="og:site_name" content="Where They Began" />
-    <meta property="og:image" content="https://i.ytimg.com/vi/TrY8zHcJ-D8/hqdefault.jpg" />
-    <meta property="og:image:alt" content="Michael Jordan Was Told He Wasn't Good Enough. He Never Forgot." />
-    <meta property="og:image:width" content="480" />
-    <meta property="og:image:height" content="360" />
+    <meta property="og:image" content="https://i.ytimg.com/vi/RoS4hstMQfM/maxresdefault.jpg" />
+    <meta property="og:image:alt" content="__FEATURED_TITLE_ATTR__" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Where They Began | Origin Stories on YouTube" />
     <meta
       name="twitter:description"
       content="Where They Began tells origin stories of creators, innovators, and athletes. One life. One Sunday. No host. A movie. New episode every week"
     />
-    <meta name="twitter:image" content="https://i.ytimg.com/vi/TrY8zHcJ-D8/hqdefault.jpg" />
-    <meta name="twitter:image:alt" content="Michael Jordan Was Told He Wasn't Good Enough. He Never Forgot." />
+    <meta name="twitter:image" content="https://i.ytimg.com/vi/RoS4hstMQfM/maxresdefault.jpg" />
+    <meta name="twitter:image:alt" content="__FEATURED_TITLE_ATTR__" />
     <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
+          {
+            "@type": "VideoObject",
+            "name": "__FEATURED_TITLE_JSON__",
+            "description": "In April 2000, Tom Brady was so embarrassed by the NFL Draft that he left his parents' house while six other quarterbacks heard their names. He went 199th.",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/RoS4hstMQfM/maxresdefault.jpg",
+              "https://i.ytimg.com/vi/RoS4hstMQfM/sddefault.jpg",
+              "https://i.ytimg.com/vi/RoS4hstMQfM/hqdefault.jpg"
+            ],
+            "uploadDate": "2026-11-26T10:00:00-05:00",
+            "embedUrl": "https://www.youtube.com/embed/RoS4hstMQfM",
+            "contentUrl": "https://www.youtube.com/watch?v=RoS4hstMQfM",
+            "url": "https://www.youtube.com/watch?v=RoS4hstMQfM",
+            "duration": "PT9M10S",
+            "creator": {
+              "@type": "Organization",
+              "name": "WhereTheyBegan",
+              "url": "https://www.youtube.com/@WhereTheyBegan"
+            }
+          },
           {
             "@type": "VideoObject",
             "name": "Michael Jordan Was Told He Wasn't Good Enough. He Never Forgot.",
@@ -1095,27 +1122,36 @@
           <p class="featured-label">FEATURED FILM</p>
           <div class="video-shell">
             <iframe
-              src="https://www.youtube.com/embed/TrY8zHcJ-D8"
-              title="Michael Jordan Was Told He Wasn't Good Enough. He Never Forgot."
+              src="https://www.youtube.com/embed/RoS4hstMQfM"
+              title="__FEATURED_TITLE_ATTR__"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowfullscreen
             ></iframe>
           </div>
           <p id="featured-film-title" class="featured-title">
-            Michael Jordan Was Told He Wasn't Good Enough. He Never Forgot.
-            <span class="featured-duration">· 9:12</span>
+            __FEATURED_TITLE_TEXT__
+            <span class="featured-duration">· 9:10</span>
           </p>
           <p class="featured-blurb">
-            In 1978, a 15-year-old sophomore at Laney High School in Wilmington, North
-            Carolina walked up to the varsity list. His name wasn't on it. Twenty years
-            later he hit the most famous shot in NBA history.
+            In April 2000, Tom Brady was so embarrassed by the NFL Draft that he left his parents'
+            house while six other quarterbacks heard their names. He went 199th.
           </p>
         </section>
 
         <section class="film-archive" aria-labelledby="archive-title">
           <p id="archive-title" class="featured-label">FILMS</p>
           <ul class="film-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=RoS4hstMQfM"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="film-list-title">__FEATURED_TITLE_TEXT__</span>
+                <span class="featured-duration">· 9:10</span>
+              </a>
+            </li>
             <li>
               <a
                 href="https://www.youtube.com/watch?v=TrY8zHcJ-D8"
