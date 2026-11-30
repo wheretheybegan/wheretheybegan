@@ -8,9 +8,15 @@ frontend:
       commands:
         - npm run build
         - test -f dist/index.html
+        - test -f dist/404.html
+        - test -f dist/styles.css
         - test -f dist/robots.txt
         - test -f dist/sitemap.xml
+        - test -f dist/favicon.ico
+        - test -f dist/favicon-32.png
+        - test -f dist/apple-touch-icon.png
         - test -f dist/18e9d492f3915e560d3b4261a7d72edb.txt
+        - test -f customHttp.yml
   artifacts:
     baseDirectory: dist
     files:

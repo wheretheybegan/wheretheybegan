@@ -1,0 +1,37 @@
+customHeaders:
+  - pattern: '/'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=0, s-maxage=300, must-revalidate'
+  - pattern: '/index.html'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=0, s-maxage=300, must-revalidate'
+  - pattern: '/404.html'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=0, s-maxage=300, must-revalidate'
+  - pattern: '/sitemap.xml'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=0, s-maxage=300, must-revalidate'
+  - pattern: '/robots.txt'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=0, s-maxage=300, must-revalidate'
+  - pattern: '/styles.css'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=3600'
+  - pattern: '/favicon.ico'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=3600'
+  - pattern: '/favicon-32.png'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=3600'
+  - pattern: '/apple-touch-icon.png'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=3600'
